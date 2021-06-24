@@ -4,4 +4,11 @@
 
 So with this simple schema you can see our mindset
 
-![UML Schema](https://www.figma.com/file/BJxO3FTH5l5j2CyhFb0xJ0/UML-MattJam?node-id=7%3A0)
+![UML Schema](https://github.com/AbderrahmaneMouzoune/mattermost-plugin-mattjam/blob/master/assets/image_2021-06-24_122327.png)
+
+
+## Roadmap project
+
+You can see the roadmap here : 
+
+![Estimated development time](https://github.com/AbderrahmaneMouzoune/mattermost-plugin-mattjam/blob/master/assets/image_2021-06-24_122922.png)
